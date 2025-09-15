@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapido-captain-safety</title>
+    <link rel="icon" href="./logorapido.png">
+
+<style>
+.header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      background-color: #0d1a36;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .logo {
+      height: 40px;
+    }
+    .nav {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.3rem 0.5rem;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      background-color: #bfa34a;
+      color: #0d1a36;
+    }
+    .nav-toggle {
+      display: none;
+      font-size: 2rem;
+      background: none;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Responsive nav toggle */
+    @media (max-width: 768px) {
+      .nav {
+        display: none;
+        flex-direction: column;
+        background-color: #0d1a36;
+        position: fixed;
+        top: 60px;
+        right: 0;
+        width: 220px;
+        padding: 2rem 1rem;
+        gap: 1rem;
+        height: calc(100vh - 60px);
+        z-index: 999;
+      }
+      .nav.nav-open {
+        display: flex;
+      }
+      .nav-toggle {
+        display: block;
+      }
+    }
+
+
+
+/* footer */
+
+footer {
+      background: #0d1a36;
+      color: white;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-around;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .footer-column {
+      min-width: 150px;
+    }
+    .footer-column h4 {
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+    .footer-column a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+    }
+    .footer-column a:hover {
+      color: #bfa34a;
+    }
+    .social-icons {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+    }
+    .social-icons a img {
+      width: 28px;
+      height: 28px;
+      filter: brightness(0) invert(1);
+      transition: opacity 0.3s ease;
+    }
+    .social-icons a img:hover {
+      opacity: 0.7;
+    }
+    .footer-bottom {
+      text-align: center;
+      margin-top: 2rem;
+      color: #bbb;
+    }
+
+    @media (max-width: 768px) {
+      .footer-content {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+     .captainsafety{
+        width: 100%;
+     }
+    .captainsafety img{
+width: 80%;
+    }
+    .divoverview{
+        width: 100%;
+    }
+     .divoverview img{
+        width: 80%;
+        margin: 0 0 0 150px ;
+     }
+
+       .left{
+      margin:  30px 0 0 20px;
+      font-size: 50px;
+    }
+    a{
+      text-decoration: none;
+    }
+    .left:hover{
+      cursor: pointer;
+    }
+
+</style>
+
+
+
+
+</head>
+<body>
+    
+
+  <header class="header">
+    <img src="./NewLogo.svg" alt="Rapido Logo" class="logo" />
+    <nav class="nav">
+      <a href="./index.html" class="nav-link">Home</a>
+      <a href="./about.html" class="nav-link">About Us</a>
+      <a href="./ads.html" class="nav-link">Rapido Ads</a>
+      <a href="./safety.html" class="nav-link active">Safety</a>
+      <a href="./blog.html" class="nav-link">Blog</a>
+      <a href="./contact.html" class="nav-link">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation menu">&#9776;</button>
+  </header>
+
+  <a href="./safety.html">
+  <h1 class="left">⬅️</h1>
+  </a>
+
+
+<div class="captainsafety">
+
+<img src="./captain-safety.png" alt="">
+
+</div>
+<div class="divoverview">
+<img src="./safety_groups_overview (1).png" alt="">
+
+</div>
+
+  <!-- footer -->
+   
+  <footer>
+    <div class="footer-content">
+      <div class="footer-column">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Safety</a>
+        <a href="#">Careers</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div class="footer-column">
+        <a href="#">Customer Terms - Bike Taxi</a>
+        <a href="#">Customer Terms - Cabs and Auto</a>
+        <a href="#">Corporate Affairs</a>
+      </div>
+      <div class="footer-column">
+        <a href="#">Captain Terms - Bike Taxi</a>
+        <a href="#">Captain Terms - Cabs and Auto</a>
+        <a href="#">Blog</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="footer-column social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="./facebook.svg" alt="Facebook" /></a>
+          <a href="#"><img src="./twitter.svg" alt="Twitter" /></a>
+          <a href="#"><img src="./linkedin.svg" alt="LinkedIn" /></a>
+          <a href="#"><img src="./instagram.svg" alt="Instagram" /></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">@ 2025 joy__sanjay_420. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+
+    navToggle.addEventListener('click', () => {
+      nav.classList.toggle('nav-open');
+    });
+  </script>
+
+
+</body>
+</html>

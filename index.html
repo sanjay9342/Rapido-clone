@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bharath Moves on Rapido!</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="./logorapido.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+<section id="home">
+  <section id="booking">
+    <div class="topcontainer">
+      <div class="summa">
+        <nav class="navbarcontainer">
+
+<div class="nave">
+
+<div class="nav1">
+
+          <img src="./NewLogo.svg" alt="Rapido Logo" class="logo" />
+
+</div>
+
+<div class="nav2">
+          <ul class="navlists" id="navlists">
+            <li><a class="active" href="./about.html">About Us</a></li>
+            <li><a href="./ads.html">Rapido Ads</a></li>
+            <li><a href="./safety.html">Safety</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
+          </ul>
+
+
+            <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+ </div>
+</div>
+  </div>
+        </nav>
+        
+
+
+<div class="div">
+  <div class="div1">
+    <img src="./—Pngtree—delivery girl on scooter_21024890.png" alt="">
+  </div>
+
+  <div class="div2">
+    <div class="locationcontainer">
+      <h1>Bharat Moves On Rapido!</h1>
+
+      <!-- Pickup -->
+      <div class="input-box">
+        <i class="fas fa-map-marker-alt icon"></i>
+        <select id="pickup">
+          <option value="">Select Pickup Location</option>
+          <option value="Karur">Karur</option>
+          <option value="Namakkal">Namakkal</option>
+          <option value="Salem">Salem</option>
+          <option value="Erode">Erode</option>
+          <option value="Madurai">Madurai</option>
+        </select>
+      </div>
+
+      <!-- Drop -->
+      <div class="input-box">
+        <i class="fa-solid fa-circle icon icon2"></i>
+        <select id="drop">
+          <option value="">Select Drop Location</option>
+          <option value="Karur">Karur</option>
+          <option value="Namakkal">Namakkal</option>
+          <option value="Salem">Salem</option>
+          <option value="Erode">Erode</option>
+          <option value="Madurai">Madurai</option>
+        </select>
+      </div>
+
+      <p id="payment"> </p>
+
+      <!-- Services -->
+      <div id="services" style="margin-top:15px;">
+        <h3>Select a Service</h3>
+        <button id="bt" type="button" ondblclick="selecteeService(this)"  onclick="selectService('Bike')">🚲 Bike</button>
+        <button id="bt" type="button" ondblclick="selecteeService(this)" onclick="selectService('Auto')">🛺 Auto</button>
+        <button id="bt" type="button" ondblclick="selecteeService(this)" onclick="selectService('Cab Economy')">🚖 Cab Economy</button>
+        <button id="bt" type="button" ondblclick="selecteeService(this)" onclick="selectService('Car Premium')">🚘 Car Premium</button>
+      </div>
+
+      <button class="bookride" onclick="bookride()">Book Ride & Pay</button>
+    </div>
+  </div>
+
+  <div class="div3">
+    <img src="./—Pngtree—delivery girl_14101877.png" alt="">
+  </div>
+</div>
+
+      </div>
+  </section>
+</section>
+
+
+</div>
+
+
+<!-- page2 -->
+
+
+<br><br><br><br><br>
+
+
+
+
+<!-- service page -->
+
+
+<div>
+<div class="servicespage">
+  <h1>Our Services</h1>
+
+  <div class="slider">
+    <div class="slides">
+      
+      
+      <div class="service"><img src="./c9bf4e04eeb9f9e5a52c55a143d095c5_1738146120477.webp"><p>Bike</p></div>
+      <div class="service"><img src="./baa331808b70d22c33bdcb6e96c3a104_1738146204279.webp"><p>Auto</p></div>
+      <div class="service"><img src="./1075eff8297f3213f71cf66b5852ced5_1738146244087.webp"><p>Auto Share</p></div>
+      <div class="service"><img src="./5e0eec287db4aae2e64b17b9fa04cbe0_1738146281373.webp"><p>Parcel</p></div>
+      <div class="service"><img src="./dd03f189ce375502079087fa3688f981_1738146314270.webp"><p>Cab Economy</p></div>
+      <div class="service"><img src="./ed7c8d4653fee97d2cd5c76f00871d72_1738146343883.webp"><p>Car Premium</p></div>
+      
+      <!-- duplicate -->
+  
+      <div class="service" id="san"><img src="./c9bf4e04eeb9f9e5a52c55a143d095c5_1738146120477.webp"><p>Bike</p></div>
+      <div class="service" id="san"><img src="./baa331808b70d22c33bdcb6e96c3a104_1738146204279.webp"><p>Auto</p></div>
+      <div class="service" id="san"><img src="./1075eff8297f3213f71cf66b5852ced5_1738146244087.webp"><p>Auto Share</p></div>
+      <div class="service" id="san"><img src="./5e0eec287db4aae2e64b17b9fa04cbe0_1738146281373.webp"><p>Parcel</p></div>
+      <div class="service" id="san"><img src="./dd03f189ce375502079087fa3688f981_1738146314270.webp"><p>Cab Economy</p></div>
+      <div class="service" id="san"><img src="./ed7c8d4653fee97d2cd5c76f00871d72_1738146343883.webp"><p>Car Premium</p></div>
+ 
+  </div>
+</div>
+
+
+</div>
+
+
+<br><br><br><br><br>
+
+<!-- page4 -->
+
+<!-- Section 1 - Quick Rides -->
+<section class="quick-rides">
+  <div class="quick-rides-text">
+    <h2>Get Quick Rides, <span>Low</span> Fares</h2>
+    <p>Rapido ensures our customers get rides quickly at the most affordable prices.</p>
+    <a href="#booking" class="btn">Book a Ride →</a>
+  </div>
+  <div class="quick-rides-img">
+    <img src="./7bfb291ed6fd8fef3949b695f66f0441_1738146457741 (1).webp" alt="Quick Rides">
+  </div>
+</section>
+<br><br><br><br><br><br>
+<!-- Section 2 - Earn -->
+<section class="earn">
+  <div class="earn-card">
+    <img src="./c1ec7791629614c8c040a2a8c68bbc79_1738146545252.webp" alt="Earn with Rapido">
+    <div class="earn-content">
+      <h2>Flexible Hours & <span>High</span> Earnings</h2>
+      <p>Join as a Rapido captain and earn on your own terms. Drive whenever you want.</p>
+      <a href="https://apps.apple.com/in/app/rapido-bike-taxi-auto-cabs/id1198464606?mt=8" class="btn-secondary">Start Earning →</a>
+    </div>
+  </div>
+</section>
+
+<br><br><br>
+<!-- safety pafe -->
+<section class="safety">
+  <div class="safety-content">
+    <h2><span>Safety</span> First, Always</h2>
+    <p>At Rapido, your safety is our commitment. Every ride is backed by stringent safety protocols and a dedicated support team.</p>
+    <a href="./safety.html" class="btn">Learn More</a>
+  </div>
+  <div class="safety-image"></div>
+  <div class="circle-bg"></div>
+  <div class="triangle-bg"></div>
+</section>
+
+<br><br><br><br>
+
+<!-- download section -->
+
+ <section class="download-section">
+  <h1>Download Rapido Apps</h1>
+  <div class="apps">
+    <div class="app">
+      <a href="https://apps.apple.com/in/app/rapido-bike-taxi-auto-cabs/id1198464606?mt=8" target="_blank" rel="noopener noreferrer">
+        <img src="./5c6ff9a6070679cf24dbf94c5b78fbbc_1743499170110.svg" alt="App Store" />
+      </a>
+      <h3>Rapido Rider</h3>
+      <p>Book Bike-Taxis, Autos & Cabs easily.</p>
+      <a href="https://apps.apple.com/in/app/rapido-bike-taxi-auto-cabs/id1198464606?mt=8" target="_blank" class="btn">Download on App Store</a>
+    </div>
+    <div class="app">
+      <a href="https://play.google.com/store/apps/details?id=com.rapido.rider&referrer=af_tranid%3D3K1hfxThmwGgJo7T1r-UUg%26af_dp%3DrapidoRider%253A%252F%252Fopen%252F%26pid%3DRapido%20Website%28Captain%29" target="_blank" rel="noopener noreferrer">
+        <img src="./d261bc5886ba0e8d96fe1257004bbfb7_1738146890759.webp" alt="Google Play" />
+      </a>
+      <h3>Rapido Captain</h3>
+      <p>Drive & Earn on your schedule.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.rapido.rider&referrer=af_tranid%3D3K1hfxThmwGgJo7T1r-UUg%26af_dp%3DrapidoRider%253A%252F%252Fopen%252F%26pid%3DRapido%20Website%28Captain%29" target="_blank" class="btn">Get it on Google Play</a>
+    </div>
+  </div>
+</section>
+
+
+<br><br>
+  <!-- footer poge -->
+   <footer>
+  <div class="footer-container">
+   
+    <div class="footer-section about">
+      <div class="logo">
+        <span class="rapido-logo">rapido</span>
+      </div>
+      <p>India’s largest bike taxi service. Fast, affordable, and always on time.</p>
+      <div class="social-icons">
+        <a href="https://x.com/home" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.youtube.com/watch?v=sWT7S6T0Qzw&list=RDsWT7S6T0Qzw&start_radio=1" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.instagram.com/joy__sanjay_420/" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+ 
+    <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Safety</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section terms">
+      <h4>Terms & Conditions</h4>
+      <ul>
+        <li><a href="#">Customer Terms - Bike Taxi</a></li>
+        <li><a href="#">Customer Terms - Cabs & Auto</a></li>
+        <li><a href="#">Corporate Affairs</a></li>
+        <li><a href="#">Captain Terms - Bike Taxi</a></li>
+        <li><a href="#">Captain Terms - Cabs & Auto</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <hr>
+  <div class="copyright">
+    <span id="year"></span>@2025 joy__sanjay_420. All rights reserved.
+  </div>
+</footer>
+
+
+</section>
+
+
+
+
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

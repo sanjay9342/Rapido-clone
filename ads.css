@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--primary-bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbarcontainer {
+  background: #0d1a36;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbarcontainer .logo {
+  height: 50px;
+}
+
+.navbarcontainer .nav ul.lists {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.navbarcontainer .nav ul.lists li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.navbarcontainer .nav ul.lists li a:hover,.navbarcontainer .nav ul.lists li a.active
+{
+  background-color: #bfa34a;
+  color: #0d1a36;
+}
+
+
+@media (max-width: 850px) {
+
+  .nav ul.lists {
+    position: absolute;
+    top: 80px; 
+    right: 0;
+    background: #0d1a36;
+    flex-direction: column;
+    width: 220px;
+    gap: 0;
+    display: none; 
+  }
+
+  .nav ul.lists li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .nav ul.lists li a {
+    display: block;
+    padding: 15px;
+  }
+
+  .hamburger {
+    display: block;
+    display: flex;
+  }
+
+ 
+  .nav ul.lists.active {
+    display: flex;
+  }
+}
+
+
+/* Ads Section */
+.ads {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.container {
+  display: flex;
+  max-width: 1200px;
+  width: 100%;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.left-section {
+  flex: 1 1 400px;
+  max-width: 600px;
+}
+
+.left-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.left-section p {
+  font-size: 1.25rem;
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.start-advertising-btn {
+  background-color: var(--accent-color);
+  color: var(--navbar-bg);
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(229, 164, 10, 0.6);
+  transition: background-color 0.3s ease;
+}
+
+.start-advertising-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+.right-section {
+  flex: 1 1 400px;
+  max-width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-section img.ads-image {
+  max-width: 100%;
+  height: auto;
+}
+
+
+.buttonads {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.buttonads button {
+  padding: 10px 50px;
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: var(--navbar-bg);
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.buttonads button:hover {
+  background-color: var(--accent-hover);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  .left-section, .right-section {
+    max
+  }
+}
+
+
+
+
+.content-section {
+  background-color: #f5f7fa;
+  padding: 60px 20px;
+  color: #333;
+}
+
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.content-box {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  flex: 1 1 300px;
+  min-width: 280px;
+}
+
+.content-box h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #0d1a36;
+}
+
+.content-box p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.content-box ul {
+  list-style: inside disc;
+  color: #555;
+}
+
+.content-box ul li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+
+@media (max-width: 768px) {
+  .content-container {
+    flex-direction: column;
+  }
+}

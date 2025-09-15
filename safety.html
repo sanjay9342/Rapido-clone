@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rapido Safety</title>
+  <link rel="stylesheet" href="safety.css" />
+  <link rel="icon" href="./logorapido.png">
+</head>
+<body>
+
+  <header class="header">
+    <img src="./NewLogo.svg" alt="Rapido Logo" class="logo" />
+    <nav class="nav">
+      <a href="./index.html" class="nav-link">Home</a>
+      <a href="./about.html" class="nav-link">About Us</a>
+      <a href="./ads.html" class="nav-link">Rapido Ads</a>
+      <a href="./safety.html" class="nav-link active">Safety</a>
+      <a href="./blog.html" class="nav-link">Blog</a>
+      <a href="./contact.html" class="nav-link">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation menu">&#9776;</button>
+  </header>
+
+  <main>
+
+  
+    <nav class="safety-tabs">
+      <a href="#" class="tab active">Overview</a>
+      <a href="./customersafety.html" class="tab">Customers</a>
+      <a href="./captainsafety.html" class="tab">Captains</a>
+    </nav>
+
+
+    <section class="hero">
+      <h1>Safety is Our Top Priority</h1>
+      <p>Committed to secure and comfortable rides for everyone.</p>
+      <img src="./safety-overview-header.png" alt="Safety Overview" class="hero-image" />
+    </section>
+
+    <section class="covers">
+      <h2>Covers Everyone</h2>
+      <div class="cover-images">
+        <img src="./cover-customer.png" alt="Customer Coverage" />
+        <img src="./cover-captain.png" alt="Captain Coverage" />
+      </div>
+    </section>
+
+    <section class="rules-section">
+      <img src="./safety_groups_overview.png" alt="Safety Groups Overview" class="rules-image" />
+    </section>
+
+    
+    <section class="way-forward">
+      <h2>The Way Forward on Safety</h2>
+      <p>We continue to innovate and add features that keep our customers and captains safe.</p>
+      <a href="#" class="learn-more">Learn More &darr;</a>
+      <img src="./wayforward-expanded.png" alt="Way Forward" />
+    </section>
+    
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4>Customer app</h4>
+        <div class="store-buttons">
+          <a href="#"><img src="./play_store.svg" alt="Google Play" /></a>
+          <a href="#"><img src="./app_store.svg" alt="App Store" /></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Captain app</h4>
+        <div class="store-buttons">
+          <a href="#"><img src="./play_store.svg" alt="Google Play" /></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Safety</a>
+        <a href="#">Careers</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div class="footer-column">
+        <a href="#">Customer Terms - Bike Taxi</a>
+        <a href="#">Customer Terms - Cabs and Auto</a>
+        <a href="#">Corporate Affairs</a>
+      </div>
+      <div class="footer-column">
+        <a href="#">Captain Terms - Bike Taxi</a>
+        <a href="#">Captain Terms - Cabs and Auto</a>
+        <a href="#">Blog</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="footer-column social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="./facebook.svg" alt="Facebook" /></a>
+          <a href="#"><img src="./twitter.svg" alt="Twitter" /></a>
+          <a href="#"><img src="./linkedin.svg" alt="LinkedIn" /></a>
+          <a href="#"><img src="./instagram.svg" alt="Instagram" /></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">@ 2025 joy__sanjay_420. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+
+    navToggle.addEventListener('click', () => {
+      nav.classList.toggle('nav-open');
+    });
+  </script>
+  
+</body>
+</html>
